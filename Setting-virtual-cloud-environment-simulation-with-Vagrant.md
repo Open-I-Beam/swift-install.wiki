@@ -22,4 +22,6 @@ Vagrant uses by default [Virtualbox](https://www.virtualbox.org/) , as a [vm hyp
         * dhcp
         * public/private
         * etc ...
+    * the provisioning method (puppet/chef/ansible ...)
+        * the location of provisioning scripts (cookbooks/manifests/playbooks) , for the chosen method
     * etc ...
