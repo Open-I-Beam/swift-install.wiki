@@ -6,4 +6,4 @@ Which will be
 * define arbitrary number of machines
 * give those machines , easily calculable ips
     * such that , they can be accessed both from host , and mutually
-As a result I defined the following [config file](https://github.com/Open-I-Beam/swift-install/blob/master/inventory/vagrant/swift_config.json) 
+As a result I defined the following [config file](https://github.com/Open-I-Beam/swift-install/blob/master/inventory/vagrant/swift_config.json) , with the following [format](https://github.com/Open-I-Beam/swift-install/wiki/Vagrant-03,-config-file) 
