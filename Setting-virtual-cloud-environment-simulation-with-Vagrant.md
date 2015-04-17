@@ -25,7 +25,7 @@ Vagrant uses by default [Virtualbox](https://www.virtualbox.org/) , as a [vm hyp
     * the provisioning method (puppet/chef/ansible ...)
         * the location of provisioning scripts (cookbooks/manifests/playbooks) , for the chosen method
     * etc ...
-* **vagrant up**: running vagrant up, from the directory where your Vagrantfile resides , will parse the Vagrantfile , and bring up your machines , in a configuration , exactly you specified , within one click.
+* **vagrant up**: running vagrant up, from the directory where your Vagrantfile resides , will parse the Vagrantfile , and bring up your machines , in a configuration , exactly you specified , within one click , unless some error happens.
     * each called to any vagrant command will parse the Vagrantfile.
     * vagrant status: will show the status of the machines from the Vagrantfile in the current directory
     * vagrant global-status: will show the status of all machines that are/were running in the host.
