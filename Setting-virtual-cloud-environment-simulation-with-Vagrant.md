@@ -8,7 +8,7 @@ Vagrant uses by default [Virtualbox](https://www.virtualbox.org/) , as a [vm hyp
 
 ## Vagrant usage in a couple of sentences
 
-* **BOXES**: Download basic vagrant readonly vm image/images , that are suitable for your hypervisor , that are called [boxes](http://docs.vagrantup.com/v2/boxes.html) (boxes for different distros can be downloaded from [here](http://www.vagrantbox.es/) or from [here](https://atlas.hashicorp.com/boxes/search) or by just google search.).
+* **boxes**: Download basic vagrant readonly vm image/images , that are suitable for your hypervisor , that are called [boxes](http://docs.vagrantup.com/v2/boxes.html) (boxes for different distros can be downloaded from [here](http://www.vagrantbox.es/) or from [here](https://atlas.hashicorp.com/boxes/search) or by just google search.).
     * review the vagrant [boxes](http://docs.vagrantup.com/v2/boxes.html) section on how to setup the box.
     * Remember that you can create your own boxes , or save running vagrant instance as a box ( for Virtulabox only ) , using:
         * vagrant package
