@@ -1,5 +1,5 @@
 # [Vagrant](https://www.vagrantup.com/)
-Vagrant is a framework , to bring-up an arbitrary number of vm's , and provision them ,using known provisioning methods  (puppet , chef , ansible , salt ...) , according to your needs , using ruby script.
+Vagrant is a framework , to bring-up an arbitrary number of vm's , and provision them ,using known provisioning methods  ([puppet](https://puppetlabs.com/) , [chef](https://www.chef.io/chef/) , [ansible](http://www.ansible.com/home) , [salt](http://saltstack.com/community/) ...) , according to your needs , using ruby script.
 
 ### [Vagrantfile](http://docs.vagrantup.com/v2/vagrantfile/index.html)
 A ruby script that defines your vm/vm's.
