@@ -12,3 +12,14 @@ Vagrant uses by default [Virtualbox](https://www.virtualbox.org/) , as a [vm hyp
     * review the vagrant [boxes](http://docs.vagrantup.com/v2/boxes.html) section on how to setup the box.
     * Remember that you can create your own boxes , or save running vagrant instance as a box ( for Virtulabox only ) , using:
         * vagrant package
+* **Vagrantfile**: Script your Vagrantfile where for each machine , you specify
+    * its box
+    * resources
+        * cpus
+        * ram
+        * storage
+    * network parameters
+        * dhcp
+        * public/private
+        * etc ...
+    * etc ...
