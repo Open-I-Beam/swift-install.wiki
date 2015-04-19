@@ -29,16 +29,16 @@ Vagrant uses by default [Virtualbox](https://www.virtualbox.org/) , as a [vm hyp
 
 ### Additional vagrant commands that can be useful ( each call to any vagrant command will parse the Vagrantfile. )
 
-* vagrant status: will show the status of the machines from the Vagrantfile in the current directory
-* vagrant global-status: will show the status of all machines that are/were running on the host.
-* vagrant up --no-provision: will bring up the machines , but will not call the provision scripts.
-* vagrant provision: will call the provision scripts (even if the machine was already provisioned)
+* **vagrant status**: will show the status of the machines from the Vagrantfile in the current directory
+* **vagrant global-status**: will show the status of all machines that are/were running on the host.
+* **vagrant up --no-provision**: will bring up the machines , but will not call the provision scripts.
+* **vagrant provision**: will call the provision scripts (even if the machine was already provisioned)
     * the 2 options above are usefull , when testing your provision scripts.
-* vagrant reload: will reload the machine with parameters but will not provision , as it's already provisioned.
+* **vagrant reload**: will reload the machine with parameters but will not provision , as it's already provisioned.
 
 ### Additional info
 
-The current host directory , where the Vagrantfile resides , is shared with the vm's guest in
-    * /vagrant
+* The current host directory , where the Vagrantfile resides , is shared with the vm's guest in
+    * **/vagrant**
     * In a case of virtualbox it is truly shared.
     * In a case of kvm, it is rsynced , so changes made within the guest , will not be seen to host , and vice versa ( after vagrant up ).
