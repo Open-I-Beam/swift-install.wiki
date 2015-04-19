@@ -8,5 +8,8 @@
     * **"ip_prefix"** - the prefix , of a private ips that will be sequentially allocated for all the machines from 2 to #total_machines + 1 , make sure that this prefix does not collide with other , private interfaces on the host
     * **"box"** - the entry in the **"boxes"** dictionary , to assign to machines globally
         * overridden by a parameter within specific machine section
-    * **"boxes"** -  
-    * **"machines"** , a dictionary of dictionaries , every entry represents a set of identically configured  machines
+    * **"boxes"** - a dictionary with the following fields:
+        * **"box"** - a name of a vagrant box (in a local repo)
+        * [**"box_url"**](http://friendsofvagrant.github.io/v1/docs/config/vm/box_url.html) (optional) - a url from where to download a box , or look [here](https://docs.vagrantup.com/v2/vagrantfile/machine_settings.html) , for more information
+        * [**disk_controller** (optional)(virtualbox only)](https://www.virtualbox.org/manual/ch08.html#vboxmanage-storageattach) - a type of controller to attach a disk to , if additional storage needed
+    * **"machines"** - a dictionary of dictionaries , every entry represents a set of identically configured  machines
