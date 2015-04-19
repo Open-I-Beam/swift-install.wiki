@@ -15,7 +15,7 @@ As a result I defined the following [config file](https://github.com/Open-I-Beam
 # General purpose usage ( without ansible )
 
 You can use the [Vagrantfile](https://github.com/Open-I-Beam/swift-install/blob/master/Vagrantfile) from this project, separated from swift installation.  
-To create easily a vagrant vm cluster , for that purpose:
+To create easily a vagrant vm cluster:
 * Download or [package](http://docs.vagrantup.com/v2/virtualbox/boxes.html) your desired boxes
 * from the Vagrantfile comment out (or fill in with your ansible stuff) the content of the ansible_provision function
     * for example:
