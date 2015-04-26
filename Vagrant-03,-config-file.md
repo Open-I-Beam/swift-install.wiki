@@ -1,4 +1,4 @@
-# [Config file format](https://github.com/Open-I-Beam/swift-install/blob/master/inventory/vagrant/swift_config.json)
+# [Config file format](https://github.com/Open-I-Beam/swift-install/blob/master/vagrant_config.json)
 
 * A JSON file with a **"vagrant"** dicitionary , with the following fields:
     * **"cpus"** - global number of cpus to allocate for each machine
