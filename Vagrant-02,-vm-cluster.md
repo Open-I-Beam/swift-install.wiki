@@ -39,4 +39,4 @@ To create easily a vagrant vm cluster:
 
 # [Vagrantfile](https://github.com/Open-I-Beam/swift-install/blob/master/Vagrantfile) implementation
 
-Read [here](https://github.com/Open-I-Beam/swift-install/wiki/Vagrant-04,-the-implementation-,-and-tips) , the implementation details , and tips for your own Vagrantfile creation.
+Read [here](https://github.com/Open-I-Beam/swift-install/wiki/Vagrant-04,-implementation-and-tips) , the implementation details , and tips for your own Vagrantfile creation.
