@@ -17,7 +17,7 @@
     * **disk_num** (optional) - a number of additional storage disks to attach.
         * defaults to 0
     * **disk_size** (optional) - a size of each additional storage device in GB.
-        * defaulrs to 4
+        * defaults to 4
     * **"machines"** - a dictionary of dictionaries , every entry represents a set of identically configured  machines
         * **\<machine-name\>** -
             * **num** - a number of machines in this group , every machine will have an identical configuration , and named **\<machine-name\>0** .. **\<machine-name\>num-1** , with ips assigned sequentially , in the order of **\<machine-name\>** definitions. Prefixes by **ip_prefix**.
