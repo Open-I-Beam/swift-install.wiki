@@ -17,4 +17,4 @@
     * **"machines"** - a dictionary of dictionaries , every entry represents a set of identically configured  machines
         * **\<machine-name\>** -
             * **num** - a number of machines in this group , every machine will have an identical configuration , and named **\<machine-name\>0** .. **\<machine-name\>num-1** , with ips assigned sequentially , in the order of **\<machine-name\>** definitions. Prefixes by **ip_prefix**.
-            * **All global parameters except ip_prefix , machines and boxes can be overridden**
+            * **All global parameters except "ip_prefix" , "machines" and "boxes" can be overridden**
