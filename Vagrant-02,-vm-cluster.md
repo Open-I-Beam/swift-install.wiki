@@ -30,10 +30,8 @@ To create easily a vagrant vm cluster:
            #end  
      end
      ```
-* You can change the location of the config file in Vagrantfile by editing the following line:
-    ```
-    file = File.read('inventory/vagrant/swift_config.json')
-    ```
+* Edit the config file in [vagrant_config.json](https://github.com/Open-I-Beam/swift-install/blob/master/vagrant_config.json)
+
 * Edit config file (see above)
 * **vagrant up**
 
