@@ -19,7 +19,7 @@ To create easily a vagrant vm cluster:
 * Download or [package](http://docs.vagrantup.com/v2/virtualbox/boxes.html) your desired boxes
 * from the Vagrantfile comment out (or fill in with your ansible stuff) the content of the ansible_provision function
     * for example:
-    ```
+    ```ruby
     def ansible_provision(server)
            #server.vm.provision :ansible do |ansible|
            #ansible.playbook = "main-vagrant.yml"
@@ -31,7 +31,7 @@ To create easily a vagrant vm cluster:
      end
      ```
 * You can change the location of the config file in Vagrantfile by editing the following line:
-    ```
+    ```ruby
     file = File.read('inventory/vagrant/swift_config.json')
     ```
 * Edit config file (see above)
