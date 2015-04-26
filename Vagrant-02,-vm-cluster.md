@@ -10,7 +10,7 @@ Which will be
 
 # Config file
 
-As a result I defined the following [config file](https://github.com/Open-I-Beam/swift-install/blob/master/inventory/vagrant/swift_config.json) , with the following [format](https://github.com/Open-I-Beam/swift-install/wiki/Vagrant-03,-config-file) 
+As a result I defined the following [config file](https://github.com/Open-I-Beam/swift-install/blob/master/vagrant_config.json) , with the following [format](https://github.com/Open-I-Beam/swift-install/wiki/Vagrant-03,-config-file) 
 
 # General purpose usage ( without ansible )
 
