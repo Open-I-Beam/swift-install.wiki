@@ -31,7 +31,7 @@ To create easily a vagrant vm cluster:
      end
      ```
 * You can change the location of the config file in Vagrantfile by editing the following line:
-    ```ruby
+    ```
     file = File.read('inventory/vagrant/swift_config.json')
     ```
 * Edit config file (see above)
