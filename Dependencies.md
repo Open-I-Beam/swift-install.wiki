@@ -2,10 +2,11 @@
 * Python >= 2.4
 * [Ansible](http://docs.ansible.com/intro_installation.html) >= 1.6 and <= 1.8 (or bleeding edge version should also work)
 in general ansible 1.9 .. 2.01 [has some bug related to delegate_to instruction](https://github.com/ansible/ansible/pull/10701) , when the user of the delegated machine is not default ( usually root ).
-    * pip install ansible==1.8.0
-        * to install pip on ubuntu
-            * apt-get install python-pip
-            * apt-get install python-dev
+    * to install ansible 1.8
+        * pip install ansible==1.8.0
+    * to install pip on ubuntu
+        * apt-get install python-pip
+        * apt-get install python-dev
 * an ansible module [keystone_service](https://github.com/openstack-ansible/openstack-ansible-modules/blob/master/keystone_service) , checked out into openstack-ansible-modules directory. 
     * to do so just run:   
       ansible-playbook pull_keystone_service_module.yml  
