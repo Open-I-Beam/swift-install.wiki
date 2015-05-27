@@ -1,9 +1,9 @@
 # For cluster deployment 
 * Python >= 2.4
-* [Ansible](http://docs.ansible.com/intro_installation.html) >= 1.6 and <= 1.8 (or bleeding edge version should also work)
+* [Ansible](http://docs.ansible.com/intro_installation.html) >= 1.9.1 (or bleeding edge version should also work)
 in general ansible 1.9 .. 2.01 [has some bug related to delegate_to instruction](https://github.com/ansible/ansible/pull/10701) , when the user of the delegated machine is not default ( usually root ).
-    * to install ansible 1.8
-        * pip install ansible==1.8.0
+    * to install ansible 1.9.1
+        * pip install ansible==1.9.1 --upgrade
     * to install pip on ubuntu
         * apt-get install python-pip
         * apt-get install python-dev
