@@ -6,6 +6,7 @@ in general ansible 1.9 .. 2.01 [has some bug related to delegate_to instruction]
     * to install ansible 1.9.1
         * pip install ansible==1.9.1 --upgrade
     * to install pip on ubuntu
+        * apt-get install libyaml-dev
         * apt-get install python-pip
         * apt-get install python-dev
 * an ansible module [keystone_service](https://github.com/openstack-ansible/openstack-ansible-modules/blob/master/keystone_service) , checked out into openstack-ansible-modules directory. 
