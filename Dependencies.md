@@ -10,7 +10,7 @@ in general ansible 1.9 .. 2.01 [has some bug related to delegate_to instruction]
             * apt-get install python-dev    
         * pip install ansible==1.9.1 --upgrade
 * an ansible module [keystone_service](https://github.com/openstack-ansible/openstack-ansible-modules/blob/master/keystone_service) , checked out into openstack-ansible-modules directory. 
-    * to do so just run:
+    * to do so just run:    
       cd provisioning   
       git clone https://github.com/openstack-ansible/openstack-ansible-modules 
     * In a current implementation , we add all the proxies , as endpoints to keystone.   
