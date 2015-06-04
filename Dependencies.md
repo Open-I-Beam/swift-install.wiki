@@ -4,11 +4,11 @@
 in general ansible 1.9 .. 2.01 [has some bug related to delegate_to instruction](https://github.com/ansible/ansible/pull/10701) , when the user of the delegated machine is not default ( usually root ).    
 **UPDATE: now it is fixed and 1.9.1 works correctly, when installed from pip**
     * to install ansible 1.9.1
+        * ubuntu
+            * apt-get install libyaml-dev
+            * apt-get install python-pip
+            * apt-get install python-dev    
         * pip install ansible==1.9.1 --upgrade
-    * to install pip on ubuntu
-        * apt-get install libyaml-dev
-        * apt-get install python-pip
-        * apt-get install python-dev
 * an ansible module [keystone_service](https://github.com/openstack-ansible/openstack-ansible-modules/blob/master/keystone_service) , checked out into openstack-ansible-modules directory. 
     * to do so just run:   
       ansible-playbook pull_keystone_service_module.yml  
