@@ -15,7 +15,7 @@ in general ansible 1.9 .. 2.01 [has some bug related to delegate_to instruction]
       git clone https://github.com/openstack-ansible/openstack-ansible-modules 
     * In a current implementation , we add all the proxies , as endpoints to keystone.   
       I doubt if its correct or not , but that what we chose to do.   
-      The ansible module prevents us doing this for some reason , so in a case you have more then one proxy server , just edit the module , [provisioning/openstack-ansible-modules/keystone_service](https://github.com/openstack-ansible/openstack-ansible-modules/blob/master/keystone_service) and comment out the if in [188](https://github.com/openstack-ansible/openstack-ansible-modules/blob/master/keystone_service#L188) , and its whole else section , then fix the indent to look like this:
+      The ansible module prevents us doing this for some reason , so in a case you have more then one proxy server , just edit the module: [provisioning/openstack-ansible-modules/keystone_service](https://github.com/openstack-ansible/openstack-ansible-modules/blob/master/keystone_service) and comment out the if in [188](https://github.com/openstack-ansible/openstack-ansible-modules/blob/master/keystone_service#L188) , and its whole else section , then fix the indent to look like this:
 ```python
     #if endpoint is None:
     endpoint = keystone.endpoints.create(region=region,
