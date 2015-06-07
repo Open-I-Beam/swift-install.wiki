@@ -35,3 +35,7 @@ in general ansible 1.9 .. 2.01 [has some bug related to delegate_to instruction]
 # For vagrant simulated cluster additionally 
 * [Vagrant](http://docs.vagrantup.com/v2/installation/) >= 1.7.2
 * [VirtualBox](https://www.virtualbox.org/wiki/Downloads) >= 4.3
+
+# Additional
+For editing ansible yaml files ( all playbooks are written in ) in vim I recommend the following plugin
+* [vim-ansible-yaml](https://github.com/chase/vim-ansible-yaml)
